@@ -1,25 +1,85 @@
 <!DOCTYPE html>
 <html>
 <head>
+<link rel="stylesheet" href="style.css">
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Student Management System</title>
+
+<style>
+body {
+    margin: 0;                /* IMPORTANT */
+    height: 100vh;            /* Full screen height */
+    display: flex;
+    justify-content: center;  /* Horizontal center */
+    align-items: center;      /* Vertical center */
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Glass card */
+.container {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    width: 350px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* Title */
+h2 {
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+    display: block;
+    width: 92%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Dashboard button */
+.btn-dashboard {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+}
+
+.btn-dashboard:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00c6ff;
+}
+
+/* Add marks button */
+.btn-marks {
+    background: linear-gradient(45deg, #11998e, #38ef7d);
+}
+
+.btn-marks:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #38ef7d;
+}
+</style>
+
 </head>
-<body>
-	<style>
-		body { font-family: Arial; background-color: #f4f6f8; text-align: center; }
-		form { background: white; padding: 20px; display: inline-block; margin-top: 50px; border-radius: 8px; }
-		input { padding: 8px; margin: 10px; }
-		button { padding: 10px 20px; background: #333; color: white; border: none; cursor: pointer; }
-	</style>
-	<form action="addStudent" method="post">
-		ID: <input type="number" name="id"><br><br>
-		Name: <input type="text" name="name"><br><br>
-		Marks: <input type="number" name="marks"><br><br>
-		
-		<button type="submit">Add Student</button>
-	</form>
+<body class = "home-bg">
+	<div class="container">
+	    <h2>🎓 Student Management System</h2>
 	
-	<br>
-	<a href="viewStudents">View Students</a>
+	    <a href="home.jsp" class="btn btn-dashboard">
+	        Go to Dashboard
+	    </a>
+	
+	    <a href="marks" class="btn btn-marks">
+	        Add Student Marks
+	    </a>
+	</div>
 </body>
 </html>

@@ -1,0 +1,38 @@
+/* Common base */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-size: 100% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Landing page */
+.home-bg {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/bg-img-03.jpg');
+}
+
+/* Dashboard */
+.dashboard-bg {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/bg-img-02.jpg');
+}
+
+/* Marks page */
+.marks-bg {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/bg-img-02.jpg');
+}
+
+/* Result page */
+.result-bg {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/bg-img-04.jpg');
+}
+
+/* Student list */
+.list-bg {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/bg-img-05.jpg');
+}
